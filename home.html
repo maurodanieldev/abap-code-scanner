@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABAP Code Scanner - Advanced Security Analysis for SAP</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-shield-alt"></i>
+                <span>ABAP Scanner</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#demo" class="nav-link">Demo</a></li>
+                <li><a href="#docs" class="nav-link">Documentation</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="https://github.com/redrays-io/ABAP-Code-Analyzer" class="nav-link" target="_blank">
+                    <i class="fab fa-github"></i> GitHub
+                </a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-new">NEW</span>
+                    <span>Next Generation Release 🚀</span>
+                </div>
+                <h1 class="hero-title">
+                    Secure Your <span class="gradient-text">SAP ABAP</span> Code
+                </h1>
+                <p class="hero-subtitle">
+                    Advanced static analysis tool that identifies security vulnerabilities,
+                    code quality issues, and best practice violations in your ABAP applications.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#demo" class="btn btn-primary">
+                        <i class="fas fa-play"></i> Try Demo
+                    </a>
+                    <a href="https://github.com/redrays-io/ABAP-Code-Analyzer" class="btn btn-secondary" target="_blank">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-target="250">0</div>
+                        <div class="stat-label">Security Checks</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="10000">0</div>
+                        <div class="stat-label">Files Analyzed</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">Vulnerabilities Found</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Powerful Features</h2>
+                <p>Everything you need to secure your ABAP codebase</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3>Vulnerability Detection</h3>
+                    <p>Identify XSS, SQL Injection, Directory Traversal, and other security vulnerabilities automatically</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Cross-Site Scripting (XSS)</li>
+                        <li><i class="fas fa-check"></i> SQL Injection</li>
+                        <li><i class="fas fa-check"></i> Directory Traversal</li>
+                        <li><i class="fas fa-check"></i> Command Injection</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3>Credential Security</h3>
+                    <p>Detect hardcoded credentials, weak encryption, and insecure authentication patterns</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Hardcoded Passwords</li>
+                        <li><i class="fas fa-check"></i> Weak Cryptography</li>
+                        <li><i class="fas fa-check"></i> API Keys Detection</li>
+                        <li><i class="fas fa-check"></i> Token Exposure</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Dataflow Analysis</h3>
+                    <p>Track how data flows through your application to identify complex vulnerabilities</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Taint Analysis</li>
+                        <li><i class="fas fa-check"></i> Source-to-Sink Tracking</li>
+                        <li><i class="fas fa-check"></i> Context-Aware Detection</li>
+                        <li><i class="fas fa-check"></i> Reduced False Positives</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <h3>Comprehensive Reports</h3>
+                    <p>Generate detailed XLSX reports with actionable insights and remediation guidance</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> XLSX Export</li>
+                        <li><i class="fas fa-check"></i> JSON/CSV Formats</li>
+                        <li><i class="fas fa-check"></i> Visual Dashboards</li>
+                        <li><i class="fas fa-check"></i> Trend Analysis</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Customizable Checks</h3>
+                    <p>Extend the scanner with custom rules and integrate into your CI/CD pipeline</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Custom Rules</li>
+                        <li><i class="fas fa-check"></i> YAML Configuration</li>
+                        <li><i class="fas fa-check"></i> Plugin Architecture</li>
+                        <li><i class="fas fa-check"></i> CI/CD Integration</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>Performance Optimized</h3>
+                    <p>Fast scanning engine that can analyze thousands of files in minutes</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Parallel Processing</li>
+                        <li><i class="fas fa-check"></i> Incremental Scans</li>
+                        <li><i class="fas fa-check"></i> Memory Efficient</li>
+                        <li><i class="fas fa-check"></i> Cache Support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="demo-section" id="demo">
+        <div class="container">
+            <div class="section-header">
+                <h2>Try It Now</h2>
+                <p>Scan your ABAP code in real-time</p>
+            </div>
+            <div class="demo-container">
+                <div class="demo-editor">
+                    <div class="editor-header">
+                        <span class="editor-title">
+                            <i class="fas fa-code"></i> ABAP Code Input
+                        </span>
+                        <button class="btn-small" id="loadSample">Load Sample</button>
+                    </div>
+                    <textarea id="codeInput" class="code-editor" placeholder="Paste your ABAP code here...">
+* Sample ABAP Code
+REPORT zsecurity_test.
+
+DATA: lv_password TYPE string VALUE 'hardcoded123',
+      lv_user_input TYPE string,
+      lv_sql TYPE string.
+
+* Potential SQL Injection
+CONCATENATE 'SELECT * FROM users WHERE name = '''
+            lv_user_input ''''
+            INTO lv_sql.
+
+* Hardcoded credential detected
+DATA: lv_api_key TYPE string VALUE 'sk-1234567890abcdef'.
+                    </textarea>
+                </div>
+                <div class="demo-results">
+                    <div class="editor-header">
+                        <span class="editor-title">
+                            <i class="fas fa-exclamation-triangle"></i> Scan Results
+                        </span>
+                        <button class="btn-small btn-scan" id="scanBtn">
+                            <i class="fas fa-search"></i> Scan Code
+                        </button>
+                    </div>
+                    <div id="scanResults" class="scan-results">
+                        <div class="results-placeholder">
+                            <i class="fas fa-search fa-3x"></i>
+                            <p>Click "Scan Code" to analyze</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Choose Your Plan</h2>
+                <p>Free open-source version or advanced enterprise features</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Community</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">0</span>
+                            <span class="period">/forever</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 50+ Security Checks</li>
+                        <li><i class="fas fa-check"></i> XLSX Reports</li>
+                        <li><i class="fas fa-check"></i> CLI Interface</li>
+                        <li><i class="fas fa-check"></i> Community Support</li>
+                        <li><i class="fas fa-check"></i> Open Source</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Dataflow Analysis</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Priority Support</li>
+                    </ul>
+                    <a href="https://github.com/redrays-io/ABAP-Code-Analyzer" class="btn btn-outline" target="_blank">
+                        Get Started
+                    </a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Popular</div>
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">Custom</span>
+                        </div>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 250+ Security Checks</li>
+                        <li><i class="fas fa-check"></i> Advanced Dataflow Analysis</li>
+                        <li><i class="fas fa-check"></i> Multiple Report Formats</li>
+                        <li><i class="fas fa-check"></i> Custom Rules Engine</li>
+                        <li><i class="fas fa-check"></i> Priority Support</li>
+                        <li><i class="fas fa-check"></i> Regular Updates</li>
+                        <li><i class="fas fa-check"></i> SLA Guarantee</li>
+                    </ul>
+                    <a href="mailto:support@redrays.io" class="btn btn-primary">
+                        Contact Sales
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentation Section -->
+    <section class="docs-section" id="docs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quick Start Guide</h2>
+                <p>Get started in minutes</p>
+            </div>
+            <div class="docs-grid">
+                <div class="doc-card">
+                    <div class="doc-step">1</div>
+                    <h3>Installation</h3>
+                    <pre><code>git clone https://github.com/redrays-io/ABAP-Code-Analyzer.git
+cd ABAP-Code-Analyzer
+pip install -r requirements.txt</code></pre>
+                </div>
+                <div class="doc-card">
+                    <div class="doc-step">2</div>
+                    <h3>Configuration</h3>
+                    <pre><code># config.yml
+checks:
+  - CheckCrossSiteScripting
+  - CheckSQLInjection
+  - CheckDirectoryTraversal</code></pre>
+                </div>
+                <div class="doc-card">
+                    <div class="doc-step">3</div>
+                    <h3>Run Scanner</h3>
+                    <pre><code>python main.py /path/to/abap/code
+
+# With custom config
+python main.py /path/to/code -c config.yml</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>ABAP Code Scanner</h4>
+                    <p>Advanced security analysis tool for SAP ABAP applications</p>
+                    <div class="social-links">
+                        <a href="https://github.com/redrays-io" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/redrays" target="_blank">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://twitter.com/redrays" target="_blank">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#docs">Documentation</a></li>
+                        <li><a href="https://github.com/redrays-io/ABAP-Code-Analyzer" target="_blank">GitHub</a></li>
+                        <li><a href="https://owasp.org/www-project-abap-code-analyzer/" target="_blank">OWASP Project</a></li>
+                        <li><a href="https://redrays.io" target="_blank">RedRays</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="https://github.com/OWASP/abap-code-analyzer/discussions" target="_blank">Community Forum</a></li>
+                        <li><a href="mailto:support@redrays.io">Contact Support</a></li>
+                        <li><a href="https://redrays.io/sap-penetration-testing" target="_blank">SAP Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">MIT License</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 RedRays, Inc. All rights reserved. | An OWASP Project</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

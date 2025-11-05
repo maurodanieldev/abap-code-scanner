@@ -8,6 +8,16 @@ pitch: A Python tool for scanning offline SAP ABAP source code to detect securit
 
 ---
 
+## 🌐 New Modern Web Interface Available!
+
+**[Try the new interactive web interface →](home.html)**
+
+We've created a modern, feature-rich web interface with:
+- Interactive code scanner demo
+- Real-time vulnerability detection
+- Beautiful dark theme design
+- Fully responsive layout
+- Live statistics and animations
 
 ## Overview
 
